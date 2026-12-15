@@ -9,7 +9,7 @@ A free calorie tracker for UNC Charlotte students. Log food, hit your calories a
 
 ## Live
 
-**https://whitesenna1243.github.io/forge/**, hosted free on GitHub Pages. Send friends the link.
+**https://shreyasbedade1243.github.io/forge/**, hosted free on GitHub Pages. Send friends the link.
 
 To publish changes after editing files in `public/`, commit them, then run:
 
